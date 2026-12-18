@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"time"
 
-	"app/dto"
+	"app/internal/dto"
 	"app/models"
 	"app/services"
 
